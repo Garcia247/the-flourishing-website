@@ -8,7 +8,7 @@
    ============================================================ */
 const THIS_WEEK = {
   date: "2027-01-07",
-  youtube: "",
+  youtube: "https://www.youtube.com/live/xiECxEWjrSI",
   topic: "Are You Surviving or Flourishing?"
 };
 /* ============================================================ */
