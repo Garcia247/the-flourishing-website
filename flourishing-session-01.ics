@@ -4,12 +4,13 @@ PRODID:-//The Flourishing Community//Flourishing Sessions//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:flourishing-session-01-20261017@theflourishing.com.ng
-DTSTAMP:20261011T123800Z
-DTSTART:20261017T080000Z
-DTEND:20261017T093000Z
-SUMMARY:Are You Surviving or Flourishing? — The Flourishing Sessions
-DESCRIPTION:Session 01 of The Flourishing Sessions. Saturday 17 October 2026. 8:00 AM Ghana / 9:00 AM Nigeria / 11:00 AM Kenya. Join room: https://theflourishing.com.ng/join
+UID:flourishing-sessions-weekly@theflourishing.com.ng
+DTSTAMP:20261223T090000Z
+DTSTART:20270107T190000Z
+DTEND:20270107T203000Z
+RRULE:FREQ=WEEKLY;BYDAY=TH
+SUMMARY:The Flourishing Sessions (live)
+DESCRIPTION:Every Thursday. 7:00 PM Ghana / 8:00 PM Nigeria / 10:00 PM Kenya. Join room: https://theflourishing.com.ng/join
 LOCATION:Online
 URL:https://theflourishing.com.ng/join
 END:VEVENT
