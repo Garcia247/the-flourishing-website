@@ -77,3 +77,4 @@ footer a{color:var(--ink);font-weight:800;text-decoration:none}
   .closing{padding-inline:22px}
   footer{flex-direction:column}
 }
+.brand small{display:block;font:600 12px/1.2 Arial,sans-serif;letter-spacing:0;color:var(--muted);margin-top:6px}

@@ -200,3 +200,6 @@ h3 { font-size: 30px; margin: 0 0 14px; }
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
+
+.brand-text small { display: block; font: 600 12px/1.2 Arial, sans-serif; letter-spacing: 0; color: var(--muted); margin-top: 6px; }
+.site-footer .parent a { color: var(--green); font-weight: 700; }

@@ -32,7 +32,7 @@
   const header = document.querySelector('.site-header');
   if (header) {
     const brandText = header.querySelector('.brand-text');
-    if (brandText) brandText.innerHTML = 'The Flourishing<br>Community';
+    if (brandText) brandText.innerHTML = 'The Flourishing<br>Community<small>by GAD Flourishing</small>';
     const nav = header.querySelector('.desktop-nav');
     if (nav) nav.innerHTML = '<a href="#top">Home</a><a href="#about">About</a><a href="#letter">The Letter</a><a href="#forum">The Forum</a><a href="#cohort">The Cohort</a><a href="#framework">The Framework</a>';
     const cta = header.querySelector('.btn-small');
